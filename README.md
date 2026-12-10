@@ -1,9 +1,9 @@
-# ⚡ Bipro Roy
+# ⚡ Roy Bipro (Bipro Roy)
 
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=3B82F6&center=true&vCenter=true&width=700&height=60&lines=Computer+Science+Student;AI+%26+Machine+Learning+Researcher;NLP+%26+LLM+Enthusiast;Building+Intelligent+Systems;Learning+%7C+Building+%7C+Researching"
-    alt="Bipro Roy - Computer Science Student, AI & ML Researcher, NLP & LLM Enthusiast"
+    alt="Roy Bipro (Bipro Roy) - Computer Science Student, AI & ML Researcher, NLP & LLM Enthusiast"
   />
 </p>
 
@@ -11,7 +11,7 @@
 
 ## 👋 About Me
 
-Hi! I'm **Bipro Roy**, a Computer Science student passionate about **Artificial Intelligence, Machine Learning, Natural Language Processing, and Software Engineering**.
+Hi! I'm **Roy Bipro**, also known as **Bipro Roy**, a full-stack developer, AI/ML researcher and Computer Science student at AIUB in Bangladesh, passionate about **Artificial Intelligence, Machine Learning, Natural Language Processing, and Software Engineering**.
 
 I enjoy understanding how intelligent systems work, experimenting with machine learning models, and turning ideas into practical projects.
 
@@ -25,6 +25,8 @@ My current interests include:
 * 🌐 **Full-Stack Web Development**
 
 I believe in learning by **building, experimenting, researching, and sharing**.
+
+🌐 **Portfolio:** [roybipro.github.io/portfolio](https://roybipro.github.io/portfolio/)
 
 📧 **Email:** `roybipro.cs@gmail.com`
 
