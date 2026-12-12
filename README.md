@@ -26,7 +26,7 @@ My current interests include:
 
 I believe in learning by **building, experimenting, researching, and sharing**.
 
-🌐 **Portfolio:** [roybipro.github.io/portfolio](https://roybipro.github.io/portfolio/)
+🌐 **Portfolio:** [roybipro.github.io](https://roybipro.github.io/)
 
 📧 **Email:** `roybipro.cs@gmail.com`
 
